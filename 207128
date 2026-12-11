@@ -1,0 +1,18 @@
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-app.js";
+
+import { getAuth } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-auth.js";
+
+const firebaseConfig = {
+    apiKey: "AIzaSyCua_ryOnu63lOsCQbO4Z5Db2wqxghe75A",
+    authDomain: "isaac-hub-6fc4a.firebaseapp.com",
+    projectId: "isaac-hub-6fc4a",
+    storageBucket: "isaac-hub-6fc4a.firebasestorage.app",
+    messagingSenderId: "724427630639",
+    appId: "1:724427630639:web:f296eb952cc6e57148feda",
+    measurementId: "G-PEEZ544KZY"
+};
+
+const app = initializeApp(firebaseConfig);
+
+export const auth = 

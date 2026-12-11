@@ -1,0 +1,42 @@
+JAVASCRIPT
+
+// Welcome message
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("ISAAC HUB Admin is running!");
+
+    const welcome = document.getElementById("adminWelcome");
+
+    if (welcome) {
+        welcome.textContent = "Welcome, Super Admin!";
+    }
+});
+
+// Dashboard navigation
+function openDashboard() {
+    window.location.href = "admin.html";
+}
+
+// Publish news
+function publishNews() {
+    alert("News publishing system will be connected soon!");
+}
+
+// Manage users
+function manageUsers() {
+    alert("User management will be available soon!");
+}
+
+// Manage football content
+function manageFootball() {
+    alert("Football management will be available soon!");
+}
+
+// Logout
+function logout() {
+    const confirmLogout = confirm("Are you sure you want to logout?");
+
+    if (confirmLogout) {
+        sessionStorage.removeItem("isaacAdmin");
+        window.location.href = "login.html";
+    }
+}

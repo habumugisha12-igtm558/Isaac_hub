@@ -1,0 +1,211 @@
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // SEARCH FUNCTION
+    const searchInput = document.querySelector(
+        ".welcome input"
+    );
+
+    const cards = document.querySelectorAll(".item");
+
+    searchInput.addEventListener("input", function () {
+
+        const searchText = searchInput.value.toLowerCase();
+
+        cards.forEach(function (card) {
+
+            const cardText = card.innerText.toLowerCase();
+
+            if (cardText.includes(searchText)) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+    // CARD CLICK FUNCTION
+    cards.forEach(function (card) {
+
+        card.addEventListener("click", function () {
+
+            const sectionName = card.querySelector("h3").innerText;
+
+            showMessage(
+                sectionName + " section selected!"
+            );
+
+        });
+
+    });
+
+    // LOGIN BUTTON
+    const loginButton = document.querySelector(".login");
+
+    loginButton.addEventListener("click", function () {
+
+        showMessage(
+            "Welcome to ISAAC HUB! Login system coming soon."
+        );
+
+    });
+
+    // NAVIGATION
+    const navLinks = document.querySelectorAll("nav a");
+
+    navLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            const target = document.querySelector(
+                link.getAttribute("href")
+            );
+
+            if (target) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            }
+
+        });
+
+    });
+
+    // MESSAGE FUNCTION
+    function showMessage(message) {
+
+        let notification = document.getElementById("notification");
+
+        if (!notification) {
+
+            notification = document.createElement("div");
+
+            notification.id = "notification";
+
+            document.body.appendChild(notification);
+
+        }
+
+        notification.textContent = message;
+
+        notification.style.cssText = `
+            position: fixed;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1677ff;
+            color: white;
+            padding: 14px 22px;
+            border-radius: 10px;
+            z-index: 9999;
+            width: max-content;
+            max-width: 90%;
+            text-align: center;
+            box-shadow: 0 4px 20px #0008;
+        `;
+
+        clearTimeout(window.notificationTimer);
+
+        window.notificationTimer = setTimeout(function () {
+            notification.remove();
+        }, 3000);
+
+    }
+
+    console.log("ISAAC HUB is running!");
+
+});
+
+// ISAAC HUB CHAT
+
+function sendMessage() {
+    const input = document.getElementById("chatInput");
+    const messages = document.getElementById("chatMessages");
+
+    const message = input.value.trim();
+
+    if (message === "") {
+        alert("Write a message first!");
+        return;
+    }
+
+    const newMessage = document.createElement("div");
+    newMessage.className = "chat-message";
+    newMessage.textContent = "You: " + message;
+
+    messages.appendChild(newMessage);
+    input.value = "";
+}
+
+// ISAAC HUB MARKETPLACE
+
+function addProduct() {
+    const name = document.getElementById("productName").value.trim();
+    const price = document.getElementById("productPrice").value;
+    const seller = document.getElementById("sellerName").value.trim();
+
+    if (!name || !price || Number(price) <= 0 || !seller) {
+        alert("Please complete all product details!");
+        return;
+    }
+
+    const list = document.getElementById("productList");
+
+    if (list.innerText.includes("No products published yet")) {
+        list.innerHTML = "";
+    }
+
+    const card = document.createElement("div");
+    card.className = "product-card";
+
+    const title = document.createElement("h3");
+    title.textContent = name;
+
+    const amount = document.createElement("p");
+    amount.textContent = "Price: " + Number(price).toLocaleString() + " RWF";
+
+    const owner = document.createElement("p");
+    owner.textContent = "Seller: " + seller;
+
+    card.append(title, amount, owner);
+    list.appendChild(card);
+
+    document.getElementById("productName").value = "";
+    document.getElementById("productPrice").value = "";
+    document.getElementById("sellerName").value = "";
+
+    alert("Product published in this preview!");
+}
+
+// ISAAC HUB ADVERTISING
+
+function publishAd() {
+    const name = document.getElementById("adName").value.trim();
+    const description = document.getElementById("adDescription").value.trim();
+
+    if (!name || !description) {
+        alert("Complete your advertisement!");
+        return;
+    }
+
+    const list = document.getElementById("adList");
+
+    const card = document.createElement("div");
+    card.className = "ad-card";
+
+    const title = document.createElement("h3");
+    title.textContent = name;
+
+    const details = document.createElement("p");
+    details.textContent = description;
+
+    card.append(title, details);
+    list.appendChild(card);
+
+    document.getElementById("adName").value = "";
+    document.getElementById("adDescription").value = "";
+
+    alert("Advertisement published in this preview!");
+}

@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAC HUB | Super Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <h1>ISAAC HUB</h1>
+        <p>Super Admin Dashboard</p>
+    </header>
+
+    <main class="admin-container">
+
+        <section class="welcome">
+            <h2>Welcome, Super Admin</h2>
+            <p>Manage and control your ISAAC HUB platform.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Users</h3>
+                <p id="usersCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Products</h3>
+                <p id="productsCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Advertisements</h3>
+                <p id="adsCount">0</p>
+            </div>
+        </section>
+
+        <section class="admin-menu">
+            <h2>Administration</h2>
+
+            <div class="admin-links">
+                <button onclick="manageUsers()">Manage Users</button>
+                <button onclick="manageProducts()">Manage Products</button>
+                <button onclick="manageAds()">Manage Advertisements</button>
+                <button onclick="manageNews()">Manage News</button>
+                <button onclick="manageReports()">View Reports</button>
+                <button onclick="manageSettings()">Website Settings</button>
+            </div>
+        </section>
+
+        <section class="admin-activity">
+
+<section class="business-center">
+
+    <h2>Business Center</h2>
+    <p>Manage your business and earnings.</p>
+
+    <div class="business-grid">
+
+        <div class="business-card">
+            <h3>Total Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Advertising Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Premium Members</h3>
+            <p>0</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Shop Sales</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Sponsorships</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Affiliate Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+    </div>
+</section>
+
+            <h2>Recent Activity</h2>
+            <p id="activityMessage">
+                No activity available yet.
+            </p>
+        </section>
+
+        <button class="logout-btn" onclick="logoutAdmin()">
+            Logout
+        </button>
+
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html

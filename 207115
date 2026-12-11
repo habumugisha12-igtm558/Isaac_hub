@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAC HUB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ISAAC <span>HUB</span></div>
+    <button class="login">Login</button>
+</header>
+
+<section class="welcome">
+    <h1>Welcome to ISAAC HUB</h1>
+    <p>Connect. Discover. Learn. Grow.</p>
+
+    <input type="search" placeholder="Search anything...">
+</section>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#chat">Chat</a>
+    <a href="#market">Market</a>
+    <a href="#news">News</a>
+</nav>
+
+<main id="home">
+
+    <h2>Explore ISAAC HUB</h2>
+
+    <div class="grid">
+
+        <div class="item" id="chat">
+            <h3>💬 Chat</h3>
+            <p>Talk with people</p>
+        </div>
+
+        <div class="item" id="market">
+            <h3>🛒 Marketplace</h3>
+            <p>Buy and sell products</p>
+        </div>
+
+        <div class="item">
+            <h3>📢 Advertising</h3>
+            <p>Promote your business</p>
+        </div>
+
+        <div class="item">
+            <h3>⚽ Sports</h3>
+            <p>Football news and results</p>
+        </div>
+
+        <div class="item" id="news">
+            <h3>📰 News</h3>
+            <p>Latest world news</p>
+        </div>
+
+        <div class="item">
+            <h3>🎬 Entertainment</h3>
+            <p>Movies and entertainment news</p>
+        </div>
+
+        <div class="item">
+            <h3>📚 Education</h3>
+            <p>Learn new skills</p>
+        </div>
+
+        <div class="item">
+            <h3>🐘 Animals</h3>
+            <p>Discover the animal world</p>
+        </div>
+
+        <div class="item">
+            <h3>📊 Sports Analysis</h3>
+            <p>Fixtures and match predictions</p>
+        </div>
+
+    </div>
+
+<section class="latest">
+<!-- ISAAC HUB SERVICES -->
+
+<section class="services">
+
+    <h2>💬 ISAAC CHAT</h2>
+    <div class="service-box">
+        <div id="chatMessages">
+            <p>Welcome to ISAAC HUB Chat!</p>
+        </div>
+
+        <input id="chatInput"
+               type="text"
+               placeholder="Write your message...">
+
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <h2>🛒 MARKETPLACE</h2>
+    <div class="service-box">
+
+        <input id="productName"
+               placeholder="Product name">
+
+        <input id="productPrice"
+               type="number"
+               placeholder="Price in RWF">
+
+        <input id="sellerName"
+               placeholder="Seller name">
+
+        <button onclick="addProduct()">Publish Product</button>
+
+        <div id="productList">
+            <p>No products published yet.</p>
+        </div>
+    </div>
+
+    <h2>📢 ADVERTISING</h2>
+    <div class="service-box">
+        <p>Promote your business on ISAAC HUB.</p>
+        <input id="adName" placeholder="Business name">
+        <textarea id="adDescription"
+                  placeholder="Describe your business"></textarea>
+        <button onclick="publishAd()">Publish Advertisement</button>
+        <div id="adList"></div>
+    </div>
+
+    <h2>📰 LATEST NEWS</h2>
+    <div class="service-box">
+        <p>Stay updated with the world.</p>
+        <p>⚽ Sports and football</p>
+        <p>🎬 Entertainment</p>
+        <p>🌍 World news</p>
+    </div>
+
+    <h2>📚 EDUCATION</h2>
+    <div class="service-box">
+        <p>Learn something new every day.</p>
+        <p>Mathematics | Science | English</p>
+        <p>Technology | Business</p>
+    </div>
+
+    <h2>🐘 ANIMAL WORLD</h2>
+    <div class="service-box">
+        <p>Discover the amazing world of animals.</p>
+        <p>🦁 Lions | 🐘 Elephants | 🦒 Giraffes</p>
+        <p>Learn about wildlife and nature.</p>
+    </div>
+
+</section>
+
+        <h2>Latest Updates</h2>
+        <p>Welcome! Your world starts here.</p>
+    </section>
+
+</main>
+
+<
+<!-- ISAAC HUB BUSINESS CENTER -->
+
+<section class="business-center">
+
+    <h2>Business Center</h2>
+    <p>Manage your business and earnings.</p>
+
+    <div class="business-grid">
+
+        <div class="business-card">
+            <h3>Total Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Advertising Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Premium Members</h3>
+            <p>0</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Shop Sales</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Sponsorships</h3>
+            <p>0 RWF</p>
+        </div>
+
+        <div class="business-card">
+            <h3>Affiliate Revenue</h3>
+            <p>0 RWF</p>
+        </div>
+
+    </div>
+
+    <div class="admin-section">
+        <h2>Business Management</h2>
+
+        <div class="admin-buttons">
+            <button onclick="alert('Advertising management coming soon')">
+                Advertising
+            </button>
+
+            <button onclick="alert('Premium membership coming soon')">
+                Premium Members
+            </button>
+
+            <button onclick="alert('Online shop coming soon')">
+                Online Shop
+            </button>
+
+            <button onclick="alert('Sponsorship management coming soon')">
+                Sponsorships
+            </button>
+
+            <button onclick="alert('Payment management coming soon')">
+                Payments
+            </button>
+
+            <button onclick="alert('Affiliate system coming soon')">
+                Affiliates
+            </button>
+        </div>
+    </div>
+
+</section>
+footer>
+    <p>© 2026 ISAAC HUB</p>
+    <p>All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

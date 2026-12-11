@@ -1,0 +1,17 @@
+
+// ISAAC HUB - SUPER ADMIN LOGIN
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const loginForm = document.getElementById("adminLoginForm");
+    const message = document.getElementById("loginMessage");
+
+    loginForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        message.textContent =
+            "Authentication is not connected yet. Please wait.";
+
+        message.style.color = "red";
+    });
+

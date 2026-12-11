@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #101a30;
+    border-bottom: 1px solid #263550;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #2196ff;
+}
+
+.login {
+    background: #1677ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #102b56, #101329, #172b50);
+}
+
+.welcome h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #b7c8e5;
+    margin-bottom: 25px;
+}
+
+.welcome input {
+    width: 90%;
+    max-width: 500px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #46618b;
+    outline: none;
+    background: #ffffff;
+    font-size: 15px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 17px 10px;
+    background: #101a30;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #dce8ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2196ff;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 35px 7%;
+}
+
+main h2 {
+    margin-bottom: 22px;
+    font-size: 25px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.item {
+    background: #121e35;
+    border: 1px solid #263c60;
+    border-radius: 14px;
+    padding: 25px 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    border-color: #2196ff;
+    background: #192c4b;
+}
+
+.item h3 {
+    color: #55aaff;
+    margin-bottom: 10px;
+}
+
+.item p {
+    color: #b5c2d9;
+    font-size: 14px;
+}
+
+/* LATEST UPDATES */
+.latest {
+    margin-top: 40px;
+    padding: 25px;
+    background: #121e35;
+    border-radius: 14px;
+    border-left: 4px solid #2196ff;
+}
+
+.latest p {
+    color: #b5c2d9;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101a30;
+    color: #9cacc5;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .item {
+        padding: 17px 12px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ISAAC HUB SERVICES */
+
+.services {
+    padding: 25px 7%;
+}
+
+.services h2 {
+    margin-top: 35px;
+    color: #55aaff;
+}
+
+.service-box {
+    background: #121e35;
+    border: 1px solid #263c60;
+    padding: 20px;
+    border-radius: 14px;
+    margin-top: 15px;
+}
+
+.service-box input,
+.service-box textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+}
+
+.service-box button {
+    background: #1677ff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 8px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#chatMessages,
+#productList,
+#adList {
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.chat-message,
+.product-card,
+.ad-card {
+    background: #1c3152;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
